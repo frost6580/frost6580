@@ -8,7 +8,7 @@ Objective-C を中心に、低レイヤーから環境構築まで幅広く触�
 ### 📱 Mobile
 - iOS / Objective-C（ObjC）
 - UIKit / Auto Layout
-- Xcode / Instruments
+- Vscode / Instruments
 - Theos
 
 ### 💻 Programming Languages
@@ -26,12 +26,6 @@ Objective-C を中心に、低レイヤーから環境構築まで幅広く触�
 - Git / GitHub
 - Nginx
 - CI/CD
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=frost6580&show_icons=true&theme=github_dark)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=frost6580&layout=compact&theme=github_dark)
 
 ## 📌 Interests
 - iOS アプリ開発
