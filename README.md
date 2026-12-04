@@ -1,38 +1,13 @@
 ## Hi there 👋
 
-iOS をメインに開発している学生です。  
-Objective-C を中心に、低レイヤーから環境構築まで幅広く触っています。
+プログラミングとセキュリティが好きな学生です。\
+iOSのリバースエンジニアリングをメインに、Mach-Oバイナリの静的解析やArm64アセンブリの読解をしています。\
+FlaskとNginxを使ったサーバー構築もしています。
 
-## 🛠 Skills
+- 💻 **Languages:** Objective-C, Python, JavaScript, C++, Arm64 asm
+- 🖥 **OS:** Windows, Arch Linux, Ubuntu
+- 🍓 **Hardware:** Laptop, Raspberry Pi
+- 🤖 **AI Agent:** Claude Code (Pro)
+- 📌 **Interests:** iOSの解析、アプリ開発、リファクタリング、パフォーマンス改善
 
-### 📱 Mobile
-- iOS / Objective-C（ObjC）
-- UIKit / Auto Layout
-- Vscode / Instruments
-- Theos
-
-### 💻 Programming Languages
-- Python（自動化・ツール作成）
-- JavaScript（フロントエンド / Node.js）
-- C++（アルゴリズム・パフォーマンス重視）
-- Arm64 asm (デバッグ・静的解析)
-
-### 🖥 OS / Environment
-- Windows
-- WSL
-- Linux
-- Raspberry Pi（raspi）
-
-### ⚙️ Others
-- Git / GitHub
-- Nginx
-- CI/CD
-
-## 📌 Interests
-- iOS アプリ開発
-- 設計・リファクタリング
-- パフォーマンス改善
-- 新技術を試すこと
-
-## 📫 Contact
-- GitHub: https://github.com/frost6580
+📫 GitHub: https://github.com/frost6580
