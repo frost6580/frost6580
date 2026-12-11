@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![アクセスカウンター](https://count.getloli.com/@frost6580?theme=gelbooru)
+
 プログラミングとセキュリティが好きな学生です。\
 iOSのリバースエンジニアリングをメインに、Mach-Oバイナリの静的解析やArm64アセンブリの読解をしています。\
 FlaskとNginxを使ったサーバー構築もしています。
